@@ -181,56 +181,26 @@ requests.
 
 ## Problems I hit
 
-**An escape tunnel in the first blade design.** Each blade was originally
-thicker at its back end to fill the empty layer. Tracing every setting showed
-a 2.4 mm-tall gap under the upper blade that ran out the open end of the
-track. Moving the fillers into fixed parts (a floor block and a cover boss)
-sealed it for good. It also made the two blades identical, so you print the
-same part twice.
-
-**Threads that vanished.** My hand-built helix polyhedron rendered in preview
-but was quietly dropped in the final render. The fix was consistent face
-winding and explicit triangles.
-
-> **Lesson:** check STLs for watertightness instead of trusting the preview.
-
-**Mirror versus rotate.** Flipping a part for printing with `mirror()` creates
-its mirror image, not the same part upside down. For a cover with screw holes
-on diagonal corners, that matters. Always use `rotate([180,0,0])`.
-
-**Self-tapping screws.** Self-tapping screws won't thread into a nut, and
-driving them into the plastic would wear the thread every time I adjusted a
-knob. Since the knob is the lock, I used M3×30 machine screws and nuts, and
-changed the design to fit them.
-
 **Tight nut slots.** A 0.4 mm allowance wasn't enough. Horizontal slots print
 undersized because the roof of the slot sags slightly. I raised it to 0.8 mm
 and added a three-slot test block (0.5, 0.8 and 1.1 mm) so the value can be
-tuned in a few minutes. A housing that's already printed can be saved by
-heat-setting the nut with a soldering iron.
+tuned in a few minutes.
 
 **A knob pocket that was too tight.** The grip ribs were meant to bite into
 the screw head but overlapped it by 0.6 mm. Small printed holes also shrink,
 which made it worse. Now the ribs touch the head's nominal 5.5 mm diameter
-exactly, and the shrinkage gives a light press. A soldering-iron heat-set also
-rescues an existing knob.
+exactly, and the shrinkage gives a light press.
 
 ## Printing
 
-**Material:** PETG. PLA softens around 55 °C, which is too close to heat lamps
-for comfort.
+**Material:** PETG. PLA softens around 55 °C, which is too close to heat lamps for comfort.
 
-<!-- EDIT ME: Confirm the filament you actually used (brand/colour too, if
-     you like) and update `material` in the spec sheet above. -->
+**Settings:** 0.2 mm layers, 4 walls, 25% infill, no supports.
 
-**Settings:** 0.2 mm layers, 4 walls, 25–30% infill, no supports. For the demo
-stand, 3–4 walls and 15–20% infill.
-
-**Hardware:** 2× M3×30 socket-head cap screws (DIN 912 / ISO 4762) and 2× M3
+**Hardware:** 2× M3×30 socket-head cap screws and 2× M3
 hex nuts. A drop of CA glue holds each screw head in its knob permanently.
 
-**Test prints first:** `thread_test` (a short threaded ring pair) to check the
-thread fit, and `nut_test` to pick the nut slot clearance.
+**Test prints first:** `thread_test` (a short threaded ring pair) to check the thread fit, and `nut_test` to pick the nut slot clearance.
 
 | Part | Qty | Orientation | Notes |
 |---|---|---|---|
@@ -239,18 +209,15 @@ thread fit, and `nut_test` to pick the nut slot clearance.
 | Blade | 2 | Flat | Identical parts; scale side up |
 | Cover | 1 | Upside down, boss up | |
 | Knob | 2 | Base down | Head pocket opens on top |
-| Stand panel | 1 | Flat | Contrasting colour for photos |
-| Stand base | 1 | Flat | Engraved label |
 
 ## Installing it
 
 1. Screw the sleeve in from inside the terrarium.
 2. Drop in the blades and put on the cover.
-3. Slide each blade until it touches the cord, and match the scale readings so
-   the diamond is centred.
+3. Slide each blade until it touches the cord and the diamond is centred.
 4. Tighten the knobs.
 
-For more than one cord, bundle them tightly first. Loose cords leave gaps
+For more than one cord, bundle them together first. Loose cords leave gaps
 between them that the diamond can't close.
 
 ## The result
