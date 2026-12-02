@@ -14,14 +14,14 @@ specs:
   material: PETG
   layer_height: 0.2 mm
   walls: "4"
-  infill: 25–30%
+  infill: 25%
   supports: None
   designed_in: OpenSCAD
   printed_parts: "7"
   hardware: 2× M3×30 screws, 2× M3 nuts
   fits: 50 mm hole, 6.3 mm wall
   cord_range: 0–22 mm
-  # nozzle: ""
+  nozzle: 0.4mm
   # print_time: ""
 
 # Downloads shown under the spec sheet. Drop the files in assets/files/ and uncomment:
