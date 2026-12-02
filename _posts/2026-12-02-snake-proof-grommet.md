@@ -49,6 +49,11 @@ Cords for heating and sensors pass through a 50 mm hole fitted with a slit
 rubber grommet. The slits flex open easily, and a hatchling corn snake is thin
 enough to push straight through them.
 
+<figure>
+  <img src="{{ '/assets/videos/corn_snake_vs_slit_grommet.gif' | relative_url }}" alt="Cartoon animation of a cross-section through the terrarium wall: a red-banded corn snake slithers across the substrate inside and squeezes out through the slit rubber grommet to the outside">
+  <figcaption>Corn snake vs. slit grommet: a dramatization. The grommet did not win.</figcaption>
+</figure>
+
 I wanted a replacement that lets cords through but leaves no gap a small snake
 can use, and that the snake can't push open from the inside.
 
