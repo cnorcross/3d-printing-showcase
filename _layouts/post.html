@@ -17,8 +17,6 @@ layout: default
       <span aria-hidden="true">/</span>
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
       <span aria-hidden="true">/</span>
-      <span>{{ minutes }} min read</span>
-      {% if page.status %}<span class="badge badge--quiet">{{ page.status }}</span>{% endif %}
     </p>
     <h1 class="post__title">{{ page.title }}</h1>
     {% if page.subtitle %}<p class="post__subtitle">{{ page.subtitle }}</p>{% endif %}

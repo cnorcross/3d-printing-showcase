@@ -2,7 +2,6 @@
 title: Snake Proof Grommet
 subtitle: A lockable, adjustable cord pass-through that keeps a hatchling corn snake inside its terrarium.
 date: 2026-12-02
-status: Printed
 tags: [functional, reptile-keeping, openscad, parametric]
 
 cover: /assets/images/snake-proof-grommet/render-assembled.png
