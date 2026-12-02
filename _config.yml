@@ -6,7 +6,7 @@ tagline: A 3D printing project log
 description: >-
   Things I've designed, printed, and put to work — build logs for my
   3D modeled and printed projects, newest first.
-author: cnorcross
+author: Chris Norcross
 github_username: cnorcross
 
 # For a GitHub Pages project site this is the repo name. The GitHub
@@ -22,7 +22,7 @@ kramdown:
   input: GFM
   hard_wrap: false
 permalink: /projects/:title/
-timezone: America/New_York
+timezone: America/Los_Angeles
 
 defaults:
   - scope:

@@ -40,13 +40,7 @@ files: []
 gallery: []
 ---
 
-Our young corn snake kept squeezing out through the stock rubber grommet on
-its terrarium, so I designed and printed a replacement in OpenSCAD. It's
-lockable and adjustable: it closes down snugly around a cord and can't be
-pushed open from the inside.
-
-<!-- EDIT ME: Add the snake's name, or the story of finding it out of its
-     enclosure, if you'd like a more personal opening. -->
+Our young corn snake, Fettucine, was able to squeeze out through the stock rubber grommet on its terrarium, so I designed and printed a replacement in OpenSCAD with help from the Claude chatbot. It's lockable, adjustable, and can't be pushed open from the inside.
 
 ## The problem
 
@@ -68,23 +62,15 @@ can use, and that the snake can't push open from the inside.
   through.
 - **Plugs still fit through.** I should be able to open the full bore to pass
   a plug without removing the grommet.
-- **Easy to print.** It has to print on an Anycubic Kobra X with no supports
-  and very little hardware.
 - **Fully parametric.** The hole size, wall thickness and tolerances can be
-  changed in OpenSCAD for other enclosures.
+  changed in OpenSCAD for tweaks or use on other enclosures.
 
 ## How it works
 
 The opening is a square "diamond" formed by two sliding blades with V-notches,
 the same idea as the two-blade aperture in old cameras. Two knobs on the
 outside clamp the blades wherever you set them. The cord passes through the
-gap between the two blades' notches. That gap is the diamond, and nothing else
-connects the inside to the outside.
-
-<figure>
-  <img src="{{ '/assets/images/snake-proof-grommet/side-section.png' | relative_url }}" alt="Side-section diagram showing the stack of parts from inside to outside: sleeve, terrarium wall, housing, blade A, blade B, cover with boss, and two knobs, with the cord passing through the middle">
-  <figcaption>Side section, not to scale. Everything that adjusts or locks sits outside the wall.</figcaption>
-</figure>
+gap between the two blades' notches.
 
 There are seven printed parts:
 
@@ -110,13 +96,6 @@ sideways and are clamped from outside, pushing on them from inside can't move
 them. Pulling both blades out leaves the full 40 mm bore free for passing a
 plug.
 
-**Why not an iris?** I considered one, but FDM iris blades are thin and
-flexible, have many pins and tolerances to get right, and the overlapping
-leaves could be pushed apart.
-
-A scale engraved on each blade reads cord diameter in millimetres at the edge
-of the cover. Set both blades to the same number and the diamond is centred.
-
 <div class="figure-grid">
   <figure>
     <img src="{{ '/assets/images/snake-proof-grommet/render-exploded.png' | relative_url }}" alt="Exploded render showing, from bottom to top, the green threaded sleeve, blue housing, orange and yellow blades, light blue cover, and two knobs on long screws">
@@ -127,31 +106,6 @@ of the cover. Set both blades to the same number and the diamond is centred.
     <figcaption>Cutaway through the threads, blade layers and seals.</figcaption>
   </figure>
 </div>
-
-## Key dimensions and tolerances
-
-These are the final defaults in the file. Every one is a Customizer parameter
-or is derived from one.
-
-| Feature | Value | Notes |
-|---|---|---|
-| Wall hole / wall thickness | 50 mm / 6.3 mm | ¼-inch PVC panel |
-| Sleeve thread | 49.2 mm major, 4 mm pitch, 1.5 mm deep | 45° flanks, 0.5 mm crest; 0.4 mm radial gap to the hole |
-| Thread clearance | 0.5 mm radial | About 0.35 mm normal to the flanks |
-| Thread engagement | 8 mm | Sleeve stops 0.6 mm short of the housing floor |
-| Bore (plug pass-through) | 40.2 mm | 3 mm wall under the thread root |
-| Sleeve flange | 64 mm Ø × 3 mm | Chamfered edges, 1.2 mm chamfer into the bore |
-| Housing | 60.2 × 71.7 × 18.8 mm | |
-| Blades | 67.7 × 49.1 × 2.4 mm | 12 layers at 0.2 mm |
-| Opening range | 0 to 22 mm cord | 90° notches; blades overlap 2 mm past centre when closed |
-| Blade side clearance | 0.3 mm per side | |
-| Blade proud of rails | 0.6 mm | So the cover clamps the blades, not the rails |
-| Hard-stop clearance | 0.5 mm | Between a closed blade and the floor block or cover boss |
-| Cover | 4 mm thick | |
-| Nut slots | Nut + 0.8 mm (width and height) | Flared mouth; started at 0.4 mm |
-| Knob head pocket | 6.0 mm Ø, six ribs to 5.5 mm | Light press on an M3 head; started at 5.8 mm with ribs to 4.9 mm |
-| Knob | 18 mm Ø × 12 mm | |
-| Demo stand | Panel 150 × 150 × 6.3 mm; base 170 × 106 × 14 mm | 0.2 mm slot clearance per side |
 
 ## CAD approach
 
