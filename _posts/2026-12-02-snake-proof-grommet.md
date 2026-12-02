@@ -233,7 +233,7 @@ and locks from the outside with two knobs.
 
 <figure>
   <img src="{{ '/assets/images/snake-proof-grommet/demo-stand.png' | relative_url }}" alt="Three renders of the grommet mounted on a demo stand: from the front, from the snake side, and with the housing rotated so the blade track runs vertically">
-  <figcaption>The demo stand: front, snake side, and with the housing turned so the track runs vertically.</figcaption>
+  <figcaption>Views of the assembly front, snake side, and with the housing turned so the track runs vertically.</figcaption>
 </figure>
 
 <!-- EDIT ME: Before/after photos of the real print and the installed
@@ -246,8 +246,6 @@ and locks from the outside with two knobs.
 - `snake_proof_grommet.scad`: the parametric model, with sleeve, housing,
   blade, cover, knob, thread test and nut test parts, plus the assembly
   preview.
-- `grommet_demo_stand.scad`: the photo stand. It reads the hole size and wall
-  thickness from the grommet file.
 - STLs for every part, already in print orientation.
 
 <!-- EDIT ME: Once the .scad and STL files are in assets/files/, uncomment
