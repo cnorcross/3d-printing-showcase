@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">Snake Proof Grommet illustration</title>
+  <desc id="d">An orange grommet seated in a wall, sealing tightly around a cable, while a snake is stopped outside it.</desc>
+  <defs>
+    <pattern id="layers" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#f4f1ea"/>
+      <rect y="7" width="8" height="1" fill="#1c1b19" opacity=".05"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c1b19" stroke-opacity=".06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cable" x1="0" x2="1">
+      <stop offset="0" stop-color="#2a2926"/>
+      <stop offset=".35" stop-color="#4d4a44"/>
+      <stop offset="1" stop-color="#1c1b19"/>
+    </linearGradient>
+    <linearGradient id="boss" x1="0" x2="1">
+      <stop offset="0" stop-color="#c8400e"/>
+      <stop offset=".4" stop-color="#ff6a33"/>
+      <stop offset="1" stop-color="#b8380b"/>
+    </linearGradient>
+    <linearGradient id="flangeSide" x1="0" x2="1">
+      <stop offset="0" stop-color="#b8380b"/>
+      <stop offset=".45" stop-color="#e44c14"/>
+      <stop offset="1" stop-color="#9e2f08"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#layers)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- wall surface -->
+  <polygon points="60,600 800,330 1540,600 800,870" fill="#e6dfcf" stroke="#cfc6b3" stroke-width="2"/>
+  <g stroke="#d5ccb8" stroke-width="2">
+    <line x1="245" y1="532" x2="985" y2="802"/>
+    <line x1="430" y1="465" x2="1170" y2="735"/>
+    <line x1="615" y1="397" x2="1355" y2="667"/>
+  </g>
+
+  <!-- soft shadow -->
+  <ellipse cx="812" cy="590" rx="320" ry="128" fill="#1c1b19" opacity=".12"/>
+
+  <!-- flange -->
+  <path d="M500,540 L500,572 A300,120 0 0 0 1100,572 L1100,540 Z" fill="url(#flangeSide)"/>
+  <ellipse cx="800" cy="540" rx="300" ry="120" fill="#ff5a1f"/>
+  <ellipse cx="800" cy="540" rx="300" ry="120" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+  <!-- printed layer rings on the flange face -->
+  <g fill="none" stroke="#c8400e" stroke-opacity=".35" stroke-width="1.5">
+    <ellipse cx="800" cy="540" rx="270" ry="108"/>
+    <ellipse cx="800" cy="540" rx="240" ry="96"/>
+    <ellipse cx="800" cy="540" rx="210" ry="84"/>
+  </g>
+
+  <!-- raised boss -->
+  <path d="M630,465 L630,540 A170,68 0 0 0 970,540 L970,465 Z" fill="url(#boss)"/>
+  <g stroke="#9e2f08" stroke-opacity=".28" stroke-width="1.5" fill="none">
+    <path d="M630,480 A170,68 0 0 0 970,480"/>
+    <path d="M630,495 A170,68 0 0 0 970,495"/>
+    <path d="M630,510 A170,68 0 0 0 970,510"/>
+    <path d="M630,525 A170,68 0 0 0 970,525"/>
+  </g>
+  <ellipse cx="800" cy="465" rx="170" ry="68" fill="#ff7a45"/>
+  <ellipse cx="800" cy="465" rx="132" ry="53" fill="none" stroke="#c8400e" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <!-- bore + cable -->
+  <ellipse cx="800" cy="465" rx="70" ry="28" fill="#1c1b19"/>
+  <rect x="742" y="-10" width="116" height="475" fill="url(#cable)"/>
+  <path d="M742,465 A58,23 0 0 0 858,465" fill="#2a2926"/>
+  <rect x="762" y="-10" width="10" height="470" fill="#ffffff" opacity=".12"/>
+
+  <!-- snake, turned away -->
+  <g transform="translate(0,10)">
+    <path d="M150,700 C220,740 280,650 350,690 S470,760 520,690" fill="none" stroke="#2f6b4f" stroke-width="30" stroke-linecap="round"/>
+    <path d="M150,700 C220,740 280,650 350,690 S470,760 520,690" fill="none" stroke="#3f8a66" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 22"/>
+    <ellipse cx="532" cy="676" rx="34" ry="24" fill="#2f6b4f" transform="rotate(-28 532 676)"/>
+    <circle cx="540" cy="664" r="5" fill="#f4f1ea"/>
+    <circle cx="541" cy="664" r="2.5" fill="#1c1b19"/>
+    <path d="M560,660 l26,-14 m-26,14 l9,-2 m17,-12 l4,-10 m-4,10 l10,-3" stroke="#d62d20" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- "blocked" mark -->
+  <g transform="translate(605,628)">
+    <circle r="26" fill="#f4f1ea" stroke="#1c1b19" stroke-width="4"/>
+    <line x1="-14" y1="-14" x2="14" y2="14" stroke="#1c1b19" stroke-width="5" stroke-linecap="round"/>
+    <line x1="14" y1="-14" x2="-14" y2="14" stroke="#1c1b19" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- annotations -->
+  <g font-family="IBM Plex Mono, ui-monospace, monospace" fill="#1c1b19">
+    <g stroke="#1c1b19" stroke-width="2" fill="none">
+      <path d="M870,440 L1010,330 L1180,330"/>
+      <path d="M1080,600 L1210,700 L1360,700"/>
+    </g>
+    <circle cx="870" cy="440" r="6"/>
+    <circle cx="1080" cy="600" r="6"/>
+    <text x="1020" y="316" font-size="22" letter-spacing="2">ZERO GAP</text>
+    <text x="1020" y="350" font-size="17" fill="#4a463f">sealed around the line</text>
+    <text x="1220" y="686" font-size="22" letter-spacing="2">FLANGE</text>
+    <text x="1220" y="720" font-size="17" fill="#4a463f">covers the rough cut</text>
+  </g>
+
+</svg>

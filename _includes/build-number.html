@@ -1,0 +1,8 @@
+{%- comment -%} Sets `build_no` (e.g. "003") for include.post — oldest post is 001. {%- endcomment -%}
+{%- assign build_no = "" -%}
+{%- for p in site.posts -%}
+  {%- if p.url == include.post.url -%}
+    {%- assign n = site.posts.size | minus: forloop.index0 -%}
+    {%- assign build_no = n | prepend: "00" | slice: -3, 3 -%}
+  {%- endif -%}
+{%- endfor -%}

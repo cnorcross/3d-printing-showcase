@@ -1,0 +1,88 @@
+---
+layout: default
+---
+{% include build-number.html post=page %}
+{% assign words = content | number_of_words %}
+{% assign minutes = words | divided_by: 200 | at_least: 1 %}
+{% assign spec_values = "" %}
+{% for spec in page.specs %}{% if spec[1] and spec[1] != "" %}{% assign spec_values = spec_values | append: "x" %}{% endif %}{% endfor %}
+{% assign has_sidebar = false %}
+{% if spec_values != "" or page.files.size > 0 %}{% assign has_sidebar = true %}{% endif %}
+
+<article class="post">
+  <header class="wrap post__header">
+    <a class="back" href="{{ '/' | relative_url }}"><span aria-hidden="true">←</span> All builds</a>
+    <p class="meta">
+      <span>Build No. {{ build_no }}</span>
+      <span aria-hidden="true">/</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span aria-hidden="true">/</span>
+      <span>{{ minutes }} min read</span>
+      {% if page.status %}<span class="badge badge--quiet">{{ page.status }}</span>{% endif %}
+    </p>
+    <h1 class="post__title">{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="post__subtitle">{{ page.subtitle }}</p>{% endif %}
+    {% if page.tags.size > 0 %}
+      <ul class="tags">{% for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+    {% endif %}
+  </header>
+
+  {% if page.cover %}
+    <figure class="wrap post__cover">
+      <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">
+      {% if page.cover_caption %}<figcaption>{{ page.cover_caption }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+
+  <div class="wrap post__layout{% if has_sidebar %} post__layout--sidebar{% endif %}">
+    <div class="prose">
+      {{ content }}
+
+      {% if page.gallery.size > 0 %}
+        <h2 id="gallery">Gallery</h2>
+        <div class="gallery">
+          {% for img in page.gallery %}
+            <figure>
+              <a href="{{ img.src | relative_url }}"><img src="{{ img.src | relative_url }}" alt="{{ img.alt | default: img.caption | escape }}" loading="lazy"></a>
+              {% if img.caption %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+            </figure>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+
+    {% if has_sidebar %}
+      <aside class="specs" aria-label="Print specs">
+        {% if spec_values != "" %}
+          <h2 class="specs__title">Spec sheet</h2>
+          <dl>
+            {% for spec in page.specs %}
+              {% if spec[1] and spec[1] != "" %}
+                <div><dt>{{ spec[0] | replace: "_", " " }}</dt><dd>{{ spec[1] }}</dd></div>
+              {% endif %}
+            {% endfor %}
+          </dl>
+        {% endif %}
+        {% if page.files.size > 0 %}
+          <h2 class="specs__title">Files</h2>
+          <ul class="files">
+            {% for f in page.files %}
+              <li><a href="{% if f.url contains '://' %}{{ f.url }}{% else %}{{ f.url | relative_url }}{% endif %}">{{ f.name }} <span aria-hidden="true">↗</span></a></li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </aside>
+    {% endif %}
+  </div>
+
+  {% if page.previous or page.next %}
+    <nav class="wrap pager" aria-label="More builds">
+      {% if page.previous %}
+        <a class="pager__link" href="{{ page.previous.url | relative_url }}"><span class="pager__label">← Older</span>{{ page.previous.title }}</a>
+      {% else %}<span></span>{% endif %}
+      {% if page.next %}
+        <a class="pager__link pager__link--next" href="{{ page.next.url | relative_url }}"><span class="pager__label">Newer →</span>{{ page.next.title }}</a>
+      {% endif %}
+    </nav>
+  {% endif %}
+</article>

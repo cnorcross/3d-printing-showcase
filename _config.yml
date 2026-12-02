@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------
+# Site settings — edit these to make the site yours.
+# ---------------------------------------------------------------
+title: Layer Lines
+tagline: A 3D printing project log
+description: >-
+  Things I've designed, printed, and put to work — build logs for my
+  3D modeled and printed projects, newest first.
+author: cnorcross
+github_username: cnorcross
+
+# For a GitHub Pages project site this is the repo name. The GitHub
+# Actions workflow overrides it automatically at build time.
+url: "https://cnorcross.github.io"
+baseurl: "/3d-printing-showcase"
+
+# ---------------------------------------------------------------
+# Build settings
+# ---------------------------------------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: /projects/:title/
+timezone: America/New_York
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
