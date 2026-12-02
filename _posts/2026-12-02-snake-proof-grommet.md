@@ -54,7 +54,7 @@ enough to push straight through them.
     <source src="{{ '/assets/videos/corn_snake_vs_slit_grommet.mp4' | relative_url }}" type="video/mp4">
     Your browser can't play this video. <a href="{{ '/assets/videos/corn_snake_vs_slit_grommet.mp4' | relative_url }}">Download it instead.</a>
   </video>
-  <figcaption>Corn snake vs. slit grommet: a dramatization. The grommet did not win.</figcaption>
+  <figcaption>Corn snake vs. slit grommet: a dramatization.</figcaption>
 </figure>
 
 I wanted a replacement that lets cords through but leaves no gap a small snake
