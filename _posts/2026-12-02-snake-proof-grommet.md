@@ -40,7 +40,7 @@ files: []
 gallery: []
 ---
 
-Our young corn snake, Fettucine, was able to squeeze out through the stock rubber grommet on its terrarium, so I designed and printed a replacement in OpenSCAD with help from the Claude chatbot. It's lockable, adjustable, and can't be pushed open from the inside.
+Our young corn snake, Fettuccine, was able to squeeze out through the stock rubber grommet on its terrarium, so I designed and printed a replacement in OpenSCAD with help from the Claude chatbot. It's lockable, adjustable, and can't be pushed open from the inside.
 
 ## The problem
 
