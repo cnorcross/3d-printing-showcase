@@ -7,6 +7,6 @@ layout: default
     {% if page.subtitle %}<p class="page__subtitle">{{ page.subtitle }}</p>{% endif %}
   </header>
   <div class="prose">
-    {{ content }}
+    {% include a11y-content.html content=content %}
   </div>
 </article>

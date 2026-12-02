@@ -36,7 +36,7 @@ layout: default
 
   <div class="wrap post__layout{% if has_sidebar %} post__layout--sidebar{% endif %}">
     <div class="prose">
-      {{ content }}
+      {% include a11y-content.html content=content %}
 
       {% if page.gallery.size > 0 %}
         <h2 id="gallery">Gallery</h2>
@@ -78,10 +78,10 @@ layout: default
   {% if page.previous or page.next %}
     <nav class="wrap pager" aria-label="More builds">
       {% if page.previous %}
-        <a class="pager__link" href="{{ page.previous.url | relative_url }}"><span class="pager__label">← Older</span>{{ page.previous.title }}</a>
+        <a class="pager__link" href="{{ page.previous.url | relative_url }}"><span class="pager__label"><span aria-hidden="true">←</span> Older</span>{{ page.previous.title }}</a>
       {% else %}<span></span>{% endif %}
       {% if page.next %}
-        <a class="pager__link pager__link--next" href="{{ page.next.url | relative_url }}"><span class="pager__label">Newer →</span>{{ page.next.title }}</a>
+        <a class="pager__link pager__link--next" href="{{ page.next.url | relative_url }}"><span class="pager__label">Newer <span aria-hidden="true">→</span></span>{{ page.next.title }}</a>
       {% endif %}
     </nav>
   {% endif %}

@@ -18,7 +18,7 @@ layout: default
         <h2 class="section__title">Earlier builds</h2>
         <div class="grid">
           {% for post in site.posts offset:1 %}
-            {% include post-card.html post=post %}
+            {% include post-card.html post=post heading_level=3 %}
           {% endfor %}
         </div>
       </section>

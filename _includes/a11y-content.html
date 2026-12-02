@@ -1,0 +1,9 @@
+{%- comment -%}
+  Outputs include.content with two accessibility fixes for wide content
+  that scrolls sideways on small screens:
+  - each table is wrapped in a labelled, focusable scroll region, so the
+    table keeps its table semantics and keyboard users can scroll it;
+  - each code block is made focusable so it can be scrolled by keyboard.
+{%- endcomment -%}
+{%- assign wrap_open = '<div class="table-scroll" role="region" aria-label="Table, scrolls sideways" tabindex="0"><table>' -%}
+{{ include.content | replace: '<table>', wrap_open | replace: '</table>', '</table></div>' | replace: '<pre class="highlight">', '<pre class="highlight" tabindex="0">' | replace: '<pre>', '<pre tabindex="0">' }}

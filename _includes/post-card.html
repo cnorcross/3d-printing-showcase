@@ -15,7 +15,8 @@
       <span aria-hidden="true">/</span>
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
     </p>
-    <h2 class="card__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    {%- assign h = include.heading_level | default: 2 %}
+    <h{{ h }} class="card__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h{{ h }}>
     {% if post.subtitle %}<p class="card__subtitle">{{ post.subtitle }}</p>{% endif %}
     {% if post.tags.size > 0 %}
       <ul class="tags">{% for tag in post.tags %}<li>{{ tag }}</li>{% endfor %}</ul>

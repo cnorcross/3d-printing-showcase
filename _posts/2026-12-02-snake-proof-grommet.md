@@ -50,7 +50,10 @@ rubber grommet. The slits flex open easily, and a hatchling corn snake is thin
 enough to push straight through them.
 
 <figure>
-  <img src="{{ '/assets/videos/corn_snake_vs_slit_grommet.gif' | relative_url }}" alt="Cartoon animation of a cross-section through the terrarium wall: a red-banded corn snake slithers across the substrate inside and squeezes out through the slit rubber grommet to the outside">
+  <video controls muted loop playsinline preload="metadata" aria-label="Cartoon animation of a cross-section through the terrarium wall: a red-banded corn snake slithers across the substrate inside and squeezes out through the slit rubber grommet to the outside">
+    <source src="{{ '/assets/videos/corn_snake_vs_slit_grommet.mp4' | relative_url }}" type="video/mp4">
+    Your browser can't play this video. <a href="{{ '/assets/videos/corn_snake_vs_slit_grommet.mp4' | relative_url }}">Download it instead.</a>
+  </video>
   <figcaption>Corn snake vs. slit grommet: a dramatization. The grommet did not win.</figcaption>
 </figure>
 
